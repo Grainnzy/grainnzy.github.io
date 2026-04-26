@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 825" role="img" aria-labelledby="muesliTitle muesliDesc">
+  <title id="muesliTitle">High Protein Muesli</title>
+  <desc id="muesliDesc">Stylized placeholder artwork for Grainnzy high protein muesli.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#325b39"/>
+      <stop offset="55%" stop-color="#89b36b"/>
+      <stop offset="100%" stop-color="#efe7c9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="825" fill="url(#bg)"/>
+  <circle cx="180" cy="130" r="120" fill="#f6eed5" fill-opacity="0.22"/>
+  <circle cx="1040" cy="670" r="180" fill="#eff6db" fill-opacity="0.28"/>
+  <ellipse cx="610" cy="410" rx="255" ry="170" fill="#f8f2e8" fill-opacity="0.95"/>
+  <ellipse cx="610" cy="410" rx="205" ry="125" fill="#c5904d"/>
+  <circle cx="520" cy="382" r="25" fill="#e8d18f"/>
+  <circle cx="590" cy="445" r="18" fill="#fcf5e6"/>
+  <circle cx="655" cy="362" r="30" fill="#7b432c"/>
+  <circle cx="715" cy="438" r="22" fill="#f0c95d"/>
+  <circle cx="620" cy="402" r="16" fill="#fff8ee"/>
+  <text x="90" y="140" fill="#f9f6e9" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="4">GRAINNZY</text>
+  <text x="90" y="665" fill="#f9f6e9" font-family="Arial, sans-serif" font-size="88" font-weight="700">High Protein</text>
+  <text x="90" y="748" fill="#f9f6e9" font-family="Georgia, serif" font-size="106" font-weight="700">Muesli</text>
+</svg>

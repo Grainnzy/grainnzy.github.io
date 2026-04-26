@@ -1,0 +1,10 @@
+# This is a Node.js project, not a Python project.
+# Use the versions below on another system before running the app.
+
+node>=22.0.0
+npm>=10.0.0
+
+# Setup commands
+# npm install
+# npm run dev
+# npm run build

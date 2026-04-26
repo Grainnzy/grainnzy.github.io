@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 825" role="img" aria-labelledby="coldCoffeeTitle coldCoffeeDesc">
+  <title id="coldCoffeeTitle">High Protein Cold Coffee</title>
+  <desc id="coldCoffeeDesc">Stylized placeholder artwork for Grainnzy high protein cold coffee.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6a3428"/>
+      <stop offset="55%" stop-color="#d89e5b"/>
+      <stop offset="100%" stop-color="#f5e4c8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="825" fill="url(#bg)"/>
+  <circle cx="1020" cy="120" r="130" fill="#fff3dd" fill-opacity="0.4"/>
+  <circle cx="180" cy="720" r="180" fill="#3b1d14" fill-opacity="0.18"/>
+  <rect x="440" y="180" width="250" height="390" rx="70" fill="#ffffff" fill-opacity="0.82"/>
+  <rect x="465" y="210" width="200" height="300" rx="56" fill="#6a3428" fill-opacity="0.88"/>
+  <rect x="515" y="110" width="28" height="120" rx="14" fill="#f8f2e8"/>
+  <rect x="555" y="90" width="28" height="140" rx="14" fill="#f8f2e8"/>
+  <rect x="595" y="130" width="28" height="100" rx="14" fill="#f8f2e8"/>
+  <text x="90" y="140" fill="#fff8ec" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="4">GRAINNZY</text>
+  <text x="90" y="665" fill="#fff8ec" font-family="Arial, sans-serif" font-size="88" font-weight="700">High Protein</text>
+  <text x="90" y="748" fill="#fff8ec" font-family="Georgia, serif" font-size="106" font-weight="700">Cold Coffee</text>
+</svg>
