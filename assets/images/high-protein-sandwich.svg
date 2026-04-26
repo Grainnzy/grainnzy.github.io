@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 825" role="img" aria-labelledby="sandwichTitle sandwichDesc">
+  <title id="sandwichTitle">High Protein Sandwich</title>
+  <desc id="sandwichDesc">Stylized placeholder artwork for Grainnzy high protein sandwich.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0ab4a"/>
+      <stop offset="60%" stop-color="#f7dfb8"/>
+      <stop offset="100%" stop-color="#cd7f34"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="825" fill="url(#bg)"/>
+  <circle cx="1035" cy="140" r="140" fill="#fff6e3" fill-opacity="0.34"/>
+  <circle cx="180" cy="705" r="170" fill="#9b5f1e" fill-opacity="0.16"/>
+  <path d="M390 440c0-74 58-134 130-134h182c72 0 130 60 130 134H390Z" fill="#fff0cf"/>
+  <rect x="390" y="445" width="442" height="50" rx="20" fill="#6ea046"/>
+  <rect x="418" y="500" width="386" height="40" rx="20" fill="#b84a4f"/>
+  <rect x="382" y="548" width="458" height="110" rx="34" fill="#f6d49f"/>
+  <text x="90" y="140" fill="#fff9ef" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="4">GRAINNZY</text>
+  <text x="90" y="665" fill="#fff9ef" font-family="Arial, sans-serif" font-size="88" font-weight="700">High Protein</text>
+  <text x="90" y="748" fill="#fff9ef" font-family="Georgia, serif" font-size="106" font-weight="700">Sandwich</text>
+</svg>
