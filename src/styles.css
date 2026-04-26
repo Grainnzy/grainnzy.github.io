@@ -778,16 +778,13 @@ li {
 @media (max-width: 980px) {
     .hero,
     .story-section,
-    .launch-section,
-    .promise-grid,
-    .experience-grid,
-    .audience-grid,
-    .hero-stats {
+    .launch-section {
         grid-template-columns: 1fr;
     }
 
-    .menu-grid {
-        grid-template-columns: 1fr;
+    .promise-grid,
+    .experience-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .topbar {
@@ -857,11 +854,42 @@ li {
     }
 
     h1 {
-        font-size: clamp(2.8rem, 16vw, 4rem);
+        font-size: clamp(2.4rem, 13vw, 3.6rem);
     }
 
     h2 {
-        font-size: clamp(2rem, 10vw, 2.8rem);
+        font-size: clamp(1.8rem, 9vw, 2.6rem);
+    }
+
+    h3 {
+        font-size: 1.2rem;
+    }
+
+    .promise-grid,
+    .experience-grid,
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .audience-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .hero-stat {
+        padding: 12px 10px;
+    }
+
+    .hero-stat strong {
+        font-size: 1.5rem;
+    }
+
+    .hero-stat span {
+        font-size: 0.75rem;
     }
 
     .button,
@@ -949,7 +977,25 @@ li {
     .audience-pill,
     .promise-card,
     .site-credit {
-        padding: 18px;
+        padding: 16px;
+    }
+
+    .audience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .hero-stat {
+        padding: 10px 8px;
+    }
+
+    .hero-stat strong {
+        font-size: 1.3rem;
+        margin-bottom: 4px;
     }
 
     .mobile-cta {
